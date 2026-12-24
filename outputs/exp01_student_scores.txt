@@ -1,0 +1,8 @@
+Experiment 1: Average score per subject
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+Math    : 78.00
+Science : 87.50
+English : 83.25
+History : 81.00
+Highest average subject: Science

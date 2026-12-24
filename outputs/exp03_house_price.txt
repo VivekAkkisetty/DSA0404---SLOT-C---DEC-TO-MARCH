@@ -1,0 +1,6 @@
+Experiment 3: Average price of houses with more than four bedrooms
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+Total houses: 30
+Houses with more than 4 bedrooms: 18
+Their average sale price: 362223.5
