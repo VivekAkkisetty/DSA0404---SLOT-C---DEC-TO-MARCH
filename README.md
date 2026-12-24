@@ -7,13 +7,36 @@
 
 ---
 
+## Repository Structure
+
+```text
+DSA0404---SLOT-C---DEC-TO-MARCH/
+├── README.md
+├── requirements.txt
+├── exp01_student_scores.py
+├── exp02_average_price.py
+├── exp03_house_price.py
+├── data/
+│   └── house_data.csv
+├── outputs/
+│   ├── exp01_student_scores.txt
+│   ├── exp02_average_price.txt
+│   └── exp03_house_price.txt
+└── screenshots/
+    ├── exp01_output.png
+    ├── exp02_output.png
+    └── exp03_output.png
+```
+
+---
+
 ## Repository Contents
 
-| Exp. No. | Title | Source File | Dataset | Output File |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | Average score per subject | [exp01_student_scores.py](exp01_student_scores.py) | Built-in NumPy array | [outputs/exp01_student_scores.txt](outputs/exp01_student_scores.txt) |
-| 2 | Average price of products sold | [exp02_average_price.py](exp02_average_price.py) | Built-in NumPy array | [outputs/exp02_average_price.txt](outputs/exp02_average_price.txt) |
-| 3 | Average price of houses with more than four bedrooms | [exp03_house_price.py](exp03_house_price.py) | [data/house_data.csv](data/house_data.csv) | [outputs/exp03_house_price.txt](outputs/exp03_house_price.txt) |
+| Exp. No. | Title | Source File | Dataset | Output File | Screenshot |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | Average score per subject | [exp01_student_scores.py](exp01_student_scores.py) | Built-in NumPy array | [outputs/exp01_student_scores.txt](outputs/exp01_student_scores.txt) | [exp01_output.png](screenshots/exp01_output.png) |
+| 2 | Average price of products sold | [exp02_average_price.py](exp02_average_price.py) | Built-in NumPy array | [outputs/exp02_average_price.txt](outputs/exp02_average_price.txt) | [exp02_output.png](screenshots/exp02_output.png) |
+| 3 | Average price of houses with more than four bedrooms | [exp03_house_price.py](exp03_house_price.py) | [data/house_data.csv](data/house_data.csv) | [outputs/exp03_house_price.txt](outputs/exp03_house_price.txt) | [exp03_output.png](screenshots/exp03_output.png) |
 
 ---
 
@@ -67,6 +90,10 @@ python3 exp03_house_price.py
   Highest average subject: Science
   ```
 
+- **Output Screenshot:**
+
+![Experiment 1 Output](screenshots/exp01_output.png)
+
 - **Result:** The average score per subject was calculated successfully. **Science** achieved the highest average score (**87.50**).
 
 ---
@@ -109,6 +136,10 @@ python3 exp03_house_price.py
   Overall average price: 157.56
   ```
 
+- **Output Screenshot:**
+
+![Experiment 2 Output](screenshots/exp02_output.png)
+
 - **Result:** Row-wise averages (`[127.67, 250.00, 95.00]`) and the overall average price (**157.56**) were computed accurately.
 
 ---
@@ -140,5 +171,9 @@ python3 exp03_house_price.py
   Houses with more than 4 bedrooms: 18
   Their average sale price: 362223.5
   ```
+
+- **Output Screenshot:**
+
+![Experiment 3 Output](screenshots/exp03_output.png)
 
 - **Result:** Out of **30** total houses, **18** have more than 4 bedrooms, with an average sale price of **362223.5**.
