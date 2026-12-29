@@ -1,0 +1,8 @@
+Experiment 6: Grocery bill with discount and tax
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+Discount % [10]: 
+Tax % [5]: 
+Subtotal       : 300.0
+After discount : 270.0
+Total with tax : 283.5

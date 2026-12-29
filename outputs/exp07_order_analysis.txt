@@ -1,0 +1,27 @@
+Experiment 7: Customer order analysis
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+   customer_id order_date product_name  order_quantity
+0            1 2026-01-05          Pen               5
+1            2 2026-01-08         Book               2
+2            1 2026-02-10          Pen               3
+3            3 2026-02-15          Bag               1
+4            2 2026-03-01         Book               4
+5            1 2026-03-20          Bag               2
+
+Orders per customer:
+ customer_id
+1    3
+2    2
+3    1
+dtype: int64
+
+Average quantity per product:
+ product_name
+Bag     1.5
+Book    3.0
+Pen     4.0
+Name: order_quantity, dtype: float64
+
+Earliest order: 2026-01-05
+Latest order  : 2026-03-20

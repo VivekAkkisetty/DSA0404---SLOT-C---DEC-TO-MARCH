@@ -3,7 +3,7 @@
 **Student Name:** AKKISETTY VIVEK  
 **Register Number:** 192425260  
 **Course:** DSA0404 — Fundamentals of Data Science (Dec to March, Slot C)  
-**Experiments Included:** Experiments 1 to 5
+**Experiments Included:** Experiments 1 to 7
 
 ---
 
@@ -18,6 +18,8 @@ DSA0404---SLOT-C---DEC-TO-MARCH/
 ├── exp03_house_price.py
 ├── exp04_quarterly_sales.py
 ├── exp05_fuel_efficiency.py
+├── exp06_grocery_bill.py
+├── exp07_order_analysis.py
 ├── data/
 │   └── house_data.csv
 ├── outputs/
@@ -25,13 +27,17 @@ DSA0404---SLOT-C---DEC-TO-MARCH/
 │   ├── exp02_average_price.txt
 │   ├── exp03_house_price.txt
 │   ├── exp04_quarterly_sales.txt
-│   └── exp05_fuel_efficiency.txt
+│   ├── exp05_fuel_efficiency.txt
+│   ├── exp06_grocery_bill.txt
+│   └── exp07_order_analysis.txt
 └── screenshots/
     ├── exp01_output.png
     ├── exp02_output.png
     ├── exp03_output.png
     ├── exp04_output.png
-    └── exp05_output.png
+    ├── exp05_output.png
+    ├── exp06_output.png
+    └── exp07_output.png
 ```
 
 ---
@@ -45,6 +51,8 @@ DSA0404---SLOT-C---DEC-TO-MARCH/
 | 3 | Average price of houses with more than four bedrooms | [exp03_house_price.py](exp03_house_price.py) | [data/house_data.csv](data/house_data.csv) | [outputs/exp03_house_price.txt](outputs/exp03_house_price.txt) | [exp03_output.png](screenshots/exp03_output.png) |
 | 4 | Total sales and percentage increase | [exp04_quarterly_sales.py](exp04_quarterly_sales.py) | Built-in NumPy array | [outputs/exp04_quarterly_sales.txt](outputs/exp04_quarterly_sales.txt) | [exp04_output.png](screenshots/exp04_output.png) |
 | 5 | Average fuel efficiency and improvement | [exp05_fuel_efficiency.py](exp05_fuel_efficiency.py) | Built-in NumPy array | [outputs/exp05_fuel_efficiency.txt](outputs/exp05_fuel_efficiency.txt) | [exp05_output.png](screenshots/exp05_output.png) |
+| 6 | Grocery bill with discount and tax | [exp06_grocery_bill.py](exp06_grocery_bill.py) | Built-in lists | [outputs/exp06_grocery_bill.txt](outputs/exp06_grocery_bill.txt) | [exp06_output.png](screenshots/exp06_output.png) |
+| 7 | Customer order analysis | [exp07_order_analysis.py](exp07_order_analysis.py) | Built-in DataFrame | [outputs/exp07_order_analysis.txt](outputs/exp07_order_analysis.txt) | [exp07_output.png](screenshots/exp07_output.png) |
 
 ---
 
@@ -57,6 +65,8 @@ python3 exp02_average_price.py
 python3 exp03_house_price.py
 python3 exp04_quarterly_sales.py
 python3 exp05_fuel_efficiency.py
+python3 exp06_grocery_bill.py
+python3 exp07_order_analysis.py
 ```
 
 ---
@@ -164,6 +174,8 @@ python3 exp05_fuel_efficiency.py
   python3 exp03_house_price.py
 python3 exp04_quarterly_sales.py
 python3 exp05_fuel_efficiency.py
+python3 exp06_grocery_bill.py
+python3 exp07_order_analysis.py
   ```
 
 - **Structured Output:**
@@ -245,6 +257,8 @@ python3 exp05_fuel_efficiency.py
 - **Run Command:**
   ```bash
   python3 exp05_fuel_efficiency.py
+python3 exp06_grocery_bill.py
+python3 exp07_order_analysis.py
   ```
   *(Press Enter at both prompts to use the default values: old model `1`, new model `4`.)*
 
@@ -274,3 +288,117 @@ python3 exp05_fuel_efficiency.py
 ![Experiment 5 Output](screenshots/exp05_output.png)
 
 - **Result:** The average fuel efficiency is **31.6 mpg**, and upgrading from **Model 1** (`25 mpg`) to **Model 4** (`35 mpg`) yields a **40.00%** improvement.
+
+---
+
+## Experiment 6: Grocery Bill with Discount and Tax
+
+- **File:** `exp06_grocery_bill.py`
+- **Aim:** Compute a grocery bill subtotal from item prices and quantities, apply a discount percentage, and calculate the final payable total after tax.
+- **Input Data:**
+
+| Item | Unit Price | Quantity | Line Total |
+| :--- | :---: | :---: | :---: |
+| Item 1 | 40.0 | 2 | 80.0 |
+| Item 2 | 25.0 | 4 | 100.0 |
+| Item 3 | 120.0 | 1 | 120.0 |
+
+- **Run Command:**
+  ```bash
+  python3 exp06_grocery_bill.py
+  ```
+  *(Press Enter at both prompts to use the defaults: Discount `10%`, Tax `5%`.)*
+
+- **Structured Output:**
+
+| Metric | Value |
+| :--- | :---: |
+| Subtotal | 300.0 |
+| After Discount (10%) | 270.0 |
+| **Total with Tax (5%)** | **283.5** |
+
+- **Console Output:**
+  ```text
+  Experiment 6: Grocery bill with discount and tax
+  AKKISETTY VIVEK - 192425260
+  -------------------------------------------------------
+  Discount % [10]: 
+  Tax % [5]: 
+  Subtotal       : 300.0
+  After discount : 270.0
+  Total with tax : 283.5
+  ```
+
+- **Output Screenshot:**
+
+![Experiment 6 Output](screenshots/exp06_output.png)
+
+- **Result:** From a subtotal of **300.0**, applying a **10%** discount brings it to **270.0**, and adding **5%** tax produces a final total of **283.5**.
+
+---
+
+## Experiment 7: Customer Order Analysis
+
+- **File:** `exp07_order_analysis.py`
+- **Aim:** Analyze customer order records using a Pandas DataFrame to compute orders per customer, average quantity per product, and the earliest/latest order dates.
+- **Input Data (6 orders):**
+
+| customer_id | order_date | product_name | order_quantity |
+| :---: | :---: | :--- | :---: |
+| 1 | 2026-01-05 | Pen | 5 |
+| 2 | 2026-01-08 | Book | 2 |
+| 1 | 2026-02-10 | Pen | 3 |
+| 3 | 2026-02-15 | Bag | 1 |
+| 2 | 2026-03-01 | Book | 4 |
+| 1 | 2026-03-20 | Bag | 2 |
+
+- **Run Command:**
+  ```bash
+  python3 exp07_order_analysis.py
+  ```
+
+- **Structured Output:**
+
+| Analysis | Result |
+| :--- | :--- |
+| Orders per Customer | Customer 1: **3**, Customer 2: **2**, Customer 3: **1** |
+| Avg. Quantity per Product | Bag: **1.5**, Book: **3.0**, Pen: **4.0** |
+| Earliest Order Date | **2026-01-05** |
+| Latest Order Date | **2026-03-20** |
+
+- **Console Output:**
+  ```text
+  Experiment 7: Customer order analysis
+  AKKISETTY VIVEK - 192425260
+  -------------------------------------------------------
+     customer_id order_date product_name  order_quantity
+  0            1 2026-01-05          Pen               5
+  1            2 2026-01-08         Book               2
+  2            1 2026-02-10          Pen               3
+  3            3 2026-02-15          Bag               1
+  4            2 2026-03-01         Book               4
+  5            1 2026-03-20          Bag               2
+
+  Orders per customer:
+   customer_id
+  1    3
+  2    2
+  3    1
+  dtype: int64
+
+  Average quantity per product:
+   product_name
+  Bag     1.5
+  Book    3.0
+  Pen     4.0
+  Name: order_quantity, dtype: float64
+
+  Earliest order: 2026-01-05
+  Latest order  : 2026-03-20
+  ```
+
+- **Output Screenshot:**
+
+![Experiment 7 Output](screenshots/exp07_output.png)
+
+- **Result:** Customer **1** placed the most orders (**3**), **Pen** had the highest average quantity per order (**4.0**), and orders spanned from **2026-01-05** to **2026-03-20**.
