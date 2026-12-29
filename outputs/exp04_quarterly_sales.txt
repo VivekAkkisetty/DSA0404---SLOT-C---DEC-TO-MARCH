@@ -1,0 +1,6 @@
+Experiment 4: Total sales and percentage increase
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+Quarterly sales: [150000 175000 190000 225000]
+Total sales for the year: 740000
+Increase from Q1 to Q4: 50.00%

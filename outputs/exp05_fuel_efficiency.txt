@@ -1,0 +1,8 @@
+Experiment 5: Average fuel efficiency and improvement
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+Fuel efficiency of models: [25 30 28 35 40]
+Average: 31.6 mpg
+Old car model number (1-5) [1]: 
+New car model number (1-5) [4]: 
+Improvement from model 1 to model 4: 40.00%
