@@ -1,0 +1,27 @@
+Experiment 9: Property data analysis
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+   property_id   location  bedrooms  area_sqft  listing_price
+0          101    Chennai         3       1200        6500000
+1          102  Bangalore         5       2800       18000000
+2          103    Chennai         6       3500       22000000
+3          104  Hyderabad         2        900        4000000
+4          105  Bangalore         4       1800       11000000
+5          106  Hyderabad         5       2600       14000000
+
+Average price per location:
+ location
+Bangalore    14500000.0
+Chennai      14250000.0
+Hyderabad     9000000.0
+Name: listing_price, dtype: float64
+
+Properties with more than 4 bedrooms: 3
+
+Largest property:
+ property_id           103
+location          Chennai
+bedrooms                6
+area_sqft            3500
+listing_price    22000000
+Name: 2, dtype: object

@@ -3,7 +3,7 @@
 **Student Name:** AKKISETTY VIVEK  
 **Register Number:** 192425260  
 **Course:** DSA0404 — Fundamentals of Data Science (Dec to March, Slot C)  
-**Experiments Included:** Experiments 1 to 7
+**Experiments Included:** Experiments 1 to 9
 
 ---
 
@@ -20,6 +20,8 @@ DSA0404---SLOT-C---DEC-TO-MARCH/
 ├── exp05_fuel_efficiency.py
 ├── exp06_grocery_bill.py
 ├── exp07_order_analysis.py
+├── exp08_top_products.py
+├── exp09_property_analysis.py
 ├── data/
 │   └── house_data.csv
 ├── outputs/
@@ -29,7 +31,9 @@ DSA0404---SLOT-C---DEC-TO-MARCH/
 │   ├── exp04_quarterly_sales.txt
 │   ├── exp05_fuel_efficiency.txt
 │   ├── exp06_grocery_bill.txt
-│   └── exp07_order_analysis.txt
+│   ├── exp07_order_analysis.txt
+│   ├── exp08_top_products.txt
+│   └── exp09_property_analysis.txt
 └── screenshots/
     ├── exp01_output.png
     ├── exp02_output.png
@@ -37,7 +41,9 @@ DSA0404---SLOT-C---DEC-TO-MARCH/
     ├── exp04_output.png
     ├── exp05_output.png
     ├── exp06_output.png
-    └── exp07_output.png
+    ├── exp07_output.png
+    ├── exp08_output.png
+    └── exp09_output.png
 ```
 
 ---
@@ -53,6 +59,8 @@ DSA0404---SLOT-C---DEC-TO-MARCH/
 | 5 | Average fuel efficiency and improvement | [exp05_fuel_efficiency.py](exp05_fuel_efficiency.py) | Built-in NumPy array | [outputs/exp05_fuel_efficiency.txt](outputs/exp05_fuel_efficiency.txt) | [exp05_output.png](screenshots/exp05_output.png) |
 | 6 | Grocery bill with discount and tax | [exp06_grocery_bill.py](exp06_grocery_bill.py) | Built-in lists | [outputs/exp06_grocery_bill.txt](outputs/exp06_grocery_bill.txt) | [exp06_output.png](screenshots/exp06_output.png) |
 | 7 | Customer order analysis | [exp07_order_analysis.py](exp07_order_analysis.py) | Built-in DataFrame | [outputs/exp07_order_analysis.txt](outputs/exp07_order_analysis.txt) | [exp07_output.png](screenshots/exp07_output.png) |
+| 8 | Top 5 most sold products | [exp08_top_products.py](exp08_top_products.py) | Built-in DataFrame | [outputs/exp08_top_products.txt](outputs/exp08_top_products.txt) | [exp08_output.png](screenshots/exp08_output.png) |
+| 9 | Property data analysis | [exp09_property_analysis.py](exp09_property_analysis.py) | Built-in DataFrame | [outputs/exp09_property_analysis.txt](outputs/exp09_property_analysis.txt) | [exp09_output.png](screenshots/exp09_output.png) |
 
 ---
 
@@ -67,6 +75,8 @@ python3 exp04_quarterly_sales.py
 python3 exp05_fuel_efficiency.py
 python3 exp06_grocery_bill.py
 python3 exp07_order_analysis.py
+python3 exp08_top_products.py
+python3 exp09_property_analysis.py
 ```
 
 ---
@@ -176,6 +186,8 @@ python3 exp04_quarterly_sales.py
 python3 exp05_fuel_efficiency.py
 python3 exp06_grocery_bill.py
 python3 exp07_order_analysis.py
+python3 exp08_top_products.py
+python3 exp09_property_analysis.py
   ```
 
 - **Structured Output:**
@@ -259,6 +271,8 @@ python3 exp07_order_analysis.py
   python3 exp05_fuel_efficiency.py
 python3 exp06_grocery_bill.py
 python3 exp07_order_analysis.py
+python3 exp08_top_products.py
+python3 exp09_property_analysis.py
   ```
   *(Press Enter at both prompts to use the default values: old model `1`, new model `4`.)*
 
@@ -355,6 +369,8 @@ python3 exp07_order_analysis.py
 - **Run Command:**
   ```bash
   python3 exp07_order_analysis.py
+python3 exp08_top_products.py
+python3 exp09_property_analysis.py
   ```
 
 - **Structured Output:**
@@ -402,3 +418,114 @@ python3 exp07_order_analysis.py
 ![Experiment 7 Output](screenshots/exp07_output.png)
 
 - **Result:** Customer **1** placed the most orders (**3**), **Pen** had the highest average quantity per order (**4.0**), and orders spanned from **2026-01-05** to **2026-03-20**.
+
+---
+
+## Experiment 8: Top 5 Most Sold Products
+
+- **File:** `exp08_top_products.py`
+- **Aim:** Aggregate monthly product sales using Pandas `groupby`, sort in descending order, and identify the top 5 most sold products.
+- **Run Command:**
+  ```bash
+  python3 exp08_top_products.py
+  ```
+
+- **Structured Output:**
+
+| Rank | Product | Total Quantity Sold |
+| :---: | :--- | :---: |
+| 1 | **USB** | **42** |
+| 2 | Mouse | 25 |
+| 3 | Keyboard | 8 |
+| 4 | Headset | 6 |
+| 5 | Laptop | 5 |
+
+- **Console Output:**
+  ```text
+  Experiment 8: Top 5 most sold products
+  AKKISETTY VIVEK - 192425260
+  -------------------------------------------------------
+  Top 5 products sold in the past month:
+  product
+  USB         42
+  Mouse       25
+  Keyboard     8
+  Headset      6
+  Laptop       5
+  Name: quantity, dtype: int64
+  ```
+
+- **Output Screenshot:**
+
+![Experiment 8 Output](screenshots/exp08_output.png)
+
+- **Result:** **USB** was the top-selling product (**42** units), followed by **Mouse** (**25**), **Keyboard** (**8**), **Headset** (**6**), and **Laptop** (**5**).
+
+---
+
+## Experiment 9: Property Data Analysis
+
+- **File:** `exp09_property_analysis.py`
+- **Aim:** Analyze property listings in a Pandas DataFrame to find average listing price per location, count properties with more than 4 bedrooms, and identify the largest property by area.
+- **Input Data (6 properties):**
+
+| property_id | location | bedrooms | area_sqft | listing_price |
+| :---: | :--- | :---: | :---: | :---: |
+| 101 | Chennai | 3 | 1200 | 6500000 |
+| 102 | Bangalore | 5 | 2800 | 18000000 |
+| 103 | Chennai | 6 | 3500 | 22000000 |
+| 104 | Hyderabad | 2 | 900 | 4000000 |
+| 105 | Bangalore | 4 | 1800 | 11000000 |
+| 106 | Hyderabad | 5 | 2600 | 14000000 |
+
+- **Run Command:**
+  ```bash
+  python3 exp09_property_analysis.py
+  ```
+
+- **Structured Output:**
+
+| Analysis | Result |
+| :--- | :--- |
+| Avg. Listing Price — Bangalore | **14500000.0** |
+| Avg. Listing Price — Chennai | **14250000.0** |
+| Avg. Listing Price — Hyderabad | **9000000.0** |
+| Properties with > 4 Bedrooms | **3** |
+| Largest Property | ID **103** — Chennai, 6 bedrooms, **3500 sqft**, **22000000** |
+
+- **Console Output:**
+  ```text
+  Experiment 9: Property data analysis
+  AKKISETTY VIVEK - 192425260
+  -------------------------------------------------------
+     property_id   location  bedrooms  area_sqft  listing_price
+  0          101    Chennai         3       1200        6500000
+  1          102  Bangalore         5       2800       18000000
+  2          103    Chennai         6       3500       22000000
+  3          104  Hyderabad         2        900        4000000
+  4          105  Bangalore         4       1800       11000000
+  5          106  Hyderabad         5       2600       14000000
+
+  Average price per location:
+   location
+  Bangalore    14500000.0
+  Chennai      14250000.0
+  Hyderabad     9000000.0
+  Name: listing_price, dtype: float64
+
+  Properties with more than 4 bedrooms: 3
+
+  Largest property:
+   property_id           103
+  location          Chennai
+  bedrooms                6
+  area_sqft            3500
+  listing_price    22000000
+  Name: 2, dtype: object
+  ```
+
+- **Output Screenshot:**
+
+![Experiment 9 Output](screenshots/exp09_output.png)
+
+- **Result:** **Bangalore** has the highest average listing price (**14500000.0**), **3** properties have more than 4 bedrooms, and the largest property is ID **103** in **Chennai** (**3500 sqft**, **22000000**).

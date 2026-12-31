@@ -1,0 +1,11 @@
+Experiment 8: Top 5 most sold products
+AKKISETTY VIVEK - 192425260
+-------------------------------------------------------
+Top 5 products sold in the past month:
+product
+USB         42
+Mouse       25
+Keyboard     8
+Headset      6
+Laptop       5
+Name: quantity, dtype: int64
